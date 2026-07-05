@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Company Policies</title>
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/dashboard.css') }}">
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+
+</head>
+
+<body>
+
+<div class="sidebar">
+
+    <h2>🚀 OnboardAI</h2>
+
+    <ul>
+
+        <li><a href="/dashboard">🏠 Dashboard</a></li>
+        <li><a href="/checklist">✅ Checklist</a></li>
+        <li><a href="/policies">📘 Policies</a></li>
+        <li><a href="/chat">💬 AI Assistant</a></li>
+        <li><a href="/admin">👨‍💼 HR Admin</a></li>
+        <li><a href="/logout">🚪 Logout</a></li>
+
+    </ul>
+
+</div>
+
+<div class="main">
+
+    <h1>📘 Company Policies</h1>
+
+    <p>Search and read company policies.</p>
+
+    <input
+        type="text"
+        id="searchPolicy"
+        placeholder="Search policy..."
+        onkeyup="searchPolicy()"
+    >
+
+    <div class="policy-list">
+
+        {% for policy in policies %}
+
+        <div class="policy-card">
+
+            <h3>{{ policy.title }}</h3>
+
+            <p>{{ policy.content }}</p>
+
+        </div>
+
+        {% endfor %}
+
+    </div>
+
+</div>
+
+<script>
+
+function searchPolicy(){
+
+    let input =
+    document.getElementById("searchPolicy").value.toLowerCase();
+
+    let cards =
+    document.getElementsByClassName("policy-card");
+
+    for(let i=0;i<cards.length;i++){
+
+        let title =
+        cards[i].getElementsByTagName("h3")[0].innerHTML.toLowerCase();
+
+        if(title.indexOf(input)>-1){
+
+            cards[i].style.display="block";
+
+        }
+
+        else{
+
+            cards[i].style.display="none";
+
+        }
+
+    }
+
+}
+
+</script>
+
+</body>
+</html>

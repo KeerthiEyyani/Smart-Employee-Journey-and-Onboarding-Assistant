@@ -1,0 +1,32 @@
+[
+    {
+        "title":"Submit Government ID",
+        "status":"Pending",
+        "due_date":"10 July 2026"
+    },
+    {
+        "title":"Sign NDA Agreement",
+        "status":"Pending",
+        "due_date":"11 July 2026"
+    },
+    {
+        "title":"Complete HR Orientation",
+        "status":"Pending",
+        "due_date":"12 July 2026"
+    },
+    {
+        "title":"Laptop & Email Setup",
+        "status":"Pending",
+        "due_date":"13 July 2026"
+    },
+    {
+        "title":"Read Company Policies",
+        "status":"Pending",
+        "due_date":"14 July 2026"
+    },
+    {
+        "title":"Complete Security Training",
+        "status":"Pending",
+        "due_date":"15 July 2026"
+    }
+]

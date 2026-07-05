@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HR Admin Portal</title>
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/dashboard.css') }}">
+</head>
+
+<body>
+
+<div class="sidebar">
+
+    <h2>🚀 OnboardAI</h2>
+
+    <ul>
+        <li><a href="/dashboard">🏠 Dashboard</a></li>
+        <li><a href="/checklist">✅ Checklist</a></li>
+        <li><a href="/policies">📘 Policies</a></li>
+        <li><a href="/chat">💬 AI Assistant</a></li>
+        <li><a href="/admin">👨‍💼 HR Admin</a></li>
+        <li><a href="/logout">🚪 Logout</a></li>
+    </ul>
+
+</div>
+
+<div class="main">
+
+    <h1>👨‍💼 HR Admin Portal</h1>
+
+    <p>Manage employee onboarding progress.</p>
+
+    <table>
+
+        <thead>
+
+            <tr>
+                <th>Name</th>
+                <th>Role</th>
+                <th>Department</th>
+                <th>Progress</th>
+                <th>Status</th>
+            </tr>
+
+        </thead>
+
+        <tbody>
+
+            {% for employee in employees %}
+
+            <tr>
+
+                <td>{{ employee.name }}</td>
+
+                <td>{{ employee.role }}</td>
+
+                <td>{{ employee.department }}</td>
+
+                <td>{{ employee.progress }}%</td>
+
+                <td>
+
+                    {% if employee.progress >= 100 %}
+
+                        <span style="color:lime;">Completed</span>
+
+                    {% else %}
+
+                        <span style="color:orange;">In Progress</span>
+
+                    {% endif %}
+
+                </td>
+
+            </tr>
+
+            {% endfor %}
+
+        </tbody>
+
+    </table>
+
+</div>
+
+</body>
+</html>

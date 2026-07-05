@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Employee Checklist</title>
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/dashboard.css') }}">
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+
+</head>
+
+<body>
+
+<div class="sidebar">
+
+    <h2>🚀 OnboardAI</h2>
+
+    <ul>
+
+        <li><a href="/dashboard">🏠 Dashboard</a></li>
+        <li><a href="/checklist">✅ Checklist</a></li>
+        <li><a href="/policies">📘 Policies</a></li>
+        <li><a href="/chat">💬 AI Assistant</a></li>
+        <li><a href="/admin">👨‍💼 HR Admin</a></li>
+        <li><a href="/logout">🚪 Logout</a></li>
+
+    </ul>
+
+</div>
+
+<div class="main">
+
+    <h1>✅ Employee Onboarding Checklist</h1>
+
+    <p>Complete the following onboarding tasks.</p>
+
+    <div class="task-list">
+
+        {% for task in tasks %}
+
+        <div class="task-card">
+
+            <h3>{{ task.title }}</h3>
+
+            <p><strong>Status:</strong> {{ task.status }}</p>
+
+            <p><strong>Due Date:</strong> {{ task.due_date }}</p>
+
+            <button onclick="completeTask('{{ loop.index0 }}')">
+                Mark as Complete
+            </button>
+
+        </div>
+
+        {% endfor %}
+
+    </div>
+
+</div>
+
+<script>
+
+function completeTask(id){
+
+    alert("Task Completed Successfully!");
+
+}
+
+</script>
+
+</body>
+</html>

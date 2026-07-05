@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>OnboardAI Dashboard</title>
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/dashboard.css') }}">
+</head>
+
+<body>
+
+    <!-- Sidebar -->
+    <div class="sidebar">
+
+        <h2>🤖 OnboardAI</h2>
+
+        <ul>
+
+            <li><a class="active" href="/dashboard">🏠 Dashboard</a></li>
+
+            <li><a href="/checklist">✅ Onboarding Checklist</a></li>
+
+            <li><a href="/chat">💬 AI Chat Assistant</a></li>
+
+            <li><a href="/policies">📚 Company Policies</a></li>
+
+            <li><a href="/admin">👨‍💼 HR Admin</a></li>
+
+            <li><a href="/" onclick="logoutConfirm()">🚪 Logout</a></li>
+
+        </ul>
+
+    </div>
+
+    <!-- Dashboard -->
+    <div class="dashboard">
+
+        <h1>Welcome, Employee 👋</h1>
+
+        <p id="greeting"></p>
+
+        <p id="todayDate"></p>
+
+        <br>
+
+        <!-- Progress -->
+        <div class="card">
+
+            <h2>Onboarding Progress</h2>
+
+            <div class="progress">
+
+                <span id="progressValue">75%</span>
+
+            </div>
+
+        </div>
+
+        <!-- Reminders -->
+        <div class="card">
+
+            <h2>Urgent Reminders</h2>
+
+            <ul>
+
+                <li>✔ Submit NDA Document</li>
+
+                <li>✔ Activate Company Email</li>
+
+                <li>✔ Complete HR Training</li>
+
+            </ul>
+
+        </div>
+
+        <!-- Milestones -->
+        <div class="card">
+
+            <h2>Upcoming Milestones</h2>
+
+            <ul>
+
+                <li>Day 1 - Company Introduction</li>
+
+                <li>Day 2 - Laptop & Email Setup</li>
+
+                <li>Week 1 - Team Meeting</li>
+
+                <li>Week 2 - Compliance Training</li>
+
+            </ul>
+
+        </div>
+
+        <!-- Support Team -->
+        <div class="card">
+
+            <h2>Support Contacts</h2>
+
+            <table>
+
+                <tr>
+
+                    <th>Name</th>
+                    <th>Role</th>
+
+                </tr>
+
+                <tr>
+
+                    <td>Sarah Jenkins</td>
+                    <td>HR Representative</td>
+
+                </tr>
+
+                <tr>
+
+                    <td>David Chen</td>
+                    <td>Engineering Manager</td>
+
+                </tr>
+
+                <tr>
+
+                    <td>Emily Watson</td>
+                    <td>Buddy Mentor</td>
+
+                </tr>
+
+            </table>
+
+        </div>
+
+        <!-- Quick Actions -->
+        <div class="card">
+
+            <h2>Quick Actions</h2>
+
+            <button onclick="location.href='/checklist'">
+                Go To Checklist
+            </button>
+
+            <button onclick="location.href='/chat'">
+                AI Assistant
+            </button>
+
+            <button onclick="location.href='/policies'">
+                Company Policies
+            </button>
+
+        </div>
+
+        <footer>
+
+            © 2026 OnboardAI Employee Journey Assistant
+
+        </footer>
+
+    </div>
+
+    <script src="{{ url_for('static', filename='js/app.js') }}"></script>
+
+    <script src="{{ url_for('static', filename='js/dashboard.js') }}"></script>
+
+</body>
+
+</html>

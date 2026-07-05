@@ -1,0 +1,26 @@
+[
+    {
+        "name": "Keerthi",
+        "role": "AI Specialist",
+        "department": "Engineering",
+        "progress": 45
+    },
+    {
+        "name": "Rahul",
+        "role": "HR Executive",
+        "department": "HR",
+        "progress": 100
+    },
+    {
+        "name": "Keerthi Eyyani",
+        "role": "Student",
+        "department": "Engineering",
+        "progress": 0
+    },
+    {
+        "name": "Keerthi Eyyani",
+        "role": "Student",
+        "department": "Engineering",
+        "progress": 0
+    }
+]

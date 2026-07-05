@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>OnboardAI</title>
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/login.css') }}">
+
+</head>
+
+<body>
+
+<div class="container">
+
+    <div class="login-box">
+
+        <div class="logo">
+            🚀
+        </div>
+
+        <h1>OnboardAI</h1>
+
+        <h2>Create Onboarding Profile</h2>
+
+        <p>Enter your professional details to get started.</p>
+
+        <form method="POST">
+
+            <label>FULL NAME</label>
+
+            <input
+                type="text"
+                name="name"
+                placeholder="Enter Full Name"
+                required
+            >
+
+            <label>JOB TITLE / ROLE</label>
+
+            <input
+                type="text"
+                name="role"
+                placeholder="Machine Learning Engineer"
+                required
+            >
+
+            <label>DEPARTMENT</label>
+
+            <select name="department">
+
+                <option>Engineering</option>
+
+                <option>HR</option>
+
+                <option>Sales</option>
+
+                <option>Design</option>
+
+            </select>
+
+            <label>CORPORATE EMAIL</label>
+
+            <input
+                type="email"
+                placeholder="employee@company.com"
+                required
+            >
+
+            <label>PASSWORD</label>
+
+            <input
+                type="password"
+                placeholder="********"
+                required
+            >
+
+            <button type="submit">
+
+                Register & Setup Dashboard →
+
+            </button>
+
+        </form>
+
+    </div>
+
+</div>
+
+</body>
+</html>

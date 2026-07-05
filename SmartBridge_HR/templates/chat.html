@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>AI Chat Assistant</title>
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/dashboard.css') }}">
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+
+</head>
+
+<body>
+
+<div class="sidebar">
+
+    <h2>🚀 OnboardAI</h2>
+
+    <ul>
+
+        <li><a href="/dashboard">🏠 Dashboard</a></li>
+        <li><a href="/checklist">✅ Checklist</a></li>
+        <li><a href="/policies">📘 Policies</a></li>
+        <li><a href="/chat">💬 AI Assistant</a></li>
+        <li><a href="/admin">👨‍💼 HR Admin</a></li>
+        <li><a href="/logout">🚪 Logout</a></li>
+
+    </ul>
+
+</div>
+
+<div class="main">
+
+    <h1>💬 AI HR Assistant</h1>
+
+    <p>Ask any onboarding or company policy related questions.</p>
+
+    <div class="chat-container">
+
+        <div id="chat-box">
+
+            <div class="bot-message">
+                👋 Hello! I'm your Employee Onboarding Assistant.
+                <br><br>
+                Ask me anything about:
+                <ul>
+                    <li>Company Policies</li>
+                    <li>HR Questions</li>
+                    <li>Leave Rules</li>
+                    <li>Checklist Progress</li>
+                </ul>
+            </div>
+
+        </div>
+
+        <div class="input-area">
+
+            <input
+                type="text"
+                id="userInput"
+                placeholder="Type your question..."
+            >
+
+            <button onclick="sendMessage()">
+
+                Send
+
+            </button>
+
+        </div>
+
+    </div>
+
+</div>
+
+<script src="{{ url_for('static', filename='js/chat.js') }}"></script>
+
+</body>
+</html>
